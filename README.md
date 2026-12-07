@@ -8,8 +8,8 @@
 <div align="center">
 <p>Methods I create and provide for purchase:
   
-  Bookmark Logger, Safeguard, Solana, Ethereum, NFT, Roblox, Cookies, Beam, Phish, Screenshare method, 2FA AUTH, QR Code, MFA, Limiteds, SPL Tokens, Bitcoin Key Phrase, and LARP tools such as fake Exodus Wallet, Fake Coinbase, Fake Paypal, Fake Bank of America, Fake Chase, Fake anything you can imagine.
-  All these things I listed down are exclusive to me and my Jewish Friend who helps me develop in coding with a software engineering degree. 
+  Bookmark Logger, Safeguard, Solana, Ethereum, NFT, Roblox, Cookies, Beam, Phish, Screenshare method, 2FA AUTH, QR Code, MFA, Limiteds, SPL Tokens, Bitcoin Key Phrase, and anything you can imagine.
+  All these things I listed down are exclusive to me and my Jewish Friend who helps me develop in coding with a software engineering masters degree. 
 
   
   <ins>ANYTHING ELSE YOU SEE ON GITHUB IS FAKE, OBFUSCATED WITH A DUALHOOKED LOG, GREEDY, PIECE OF SHITS :) <ins> </p>
